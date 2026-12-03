@@ -4,4 +4,19 @@ test_cases:
     PALISADE_BRAKE_LIGHT: 0
   response: |-
     778100B62BC06B48000
+    778216D00000000AAAA
+- expected_values:
+    PALISADE_BRAKE_LIGHT: 0
+  response: |-
+    778100B62BC06B48000
     778216D00000080AAAA
+- expected_values:
+    PALISADE_BRAKE_LIGHT: 45
+  response: |-
+    778100B62BC06B48000
+    778216D2D000080AAAA
+- expected_values:
+    PALISADE_BRAKE_LIGHT: 45
+  response: |-
+    778100B62BC06B48000
+    778216D2D020080AAAA
