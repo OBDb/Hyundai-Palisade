@@ -1,6 +1,15 @@
 command_id: 7B3.7BB.220100|fc=1
 test_cases:
 - expected_values:
+    PALISADE_VSS: 3
+  response: |-
+    7BB10276201007F9606
+    7BB2168FF56525205E4
+    7BB228B04E5FFFF1BFF
+    7BB23E37FFFFFFFFFFF
+    7BB24FF4533FFFF036E
+    7BB25FF00FFFFFF0000
+- expected_values:
     PALISADE_VSS: 65
   response: |-
     7BB10276201007F9606
